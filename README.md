@@ -99,8 +99,6 @@ Open and run the following notebooks from the repository root.
 
 ## Scope
 
-## Reconstruction Workflow
-
 The reconstruction examples take precomputed GN and MLP-Mixer
 priors as inputs and demonstrate prior fusion, Jacobian-based
 measurement-consistency correction and forward residual evaluation.
