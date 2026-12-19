@@ -54,11 +54,12 @@ learning-based networks and reconstruction methods across
 cylindrical and maize-ear configurations, corresponding
 to Tables 1 and 2 of the manuscript.
 
-### Parameter Calibration
+### Parameter Calibration and Sensitivity Analysis
 
-Calibration data are provided to investigate the influence
-of the fusion weight α and the regularisation parameter β
-on reconstruction performance and measurement consistency.
+Parameter settings and digitised sensitivity curves are provided
+to illustrate the influence of the fusion weight α and the
+regularisation parameter β on reconstruction quality and
+measurement consistency for cylindrical and maize-ear configurations.
 
 ### Maize-Ear Measurements
 
