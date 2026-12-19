@@ -99,4 +99,8 @@ Open and run the following notebooks from the repository root.
 
 ## Scope
 
-The reconstruction examples use precomputed priors and focus on prior fusion and measurement-consistency correction. The full neural network training pipeline is outside the scope of this repository.
+## Reconstruction Workflow
+
+The reconstruction examples take precomputed GN and MLP-Mixer
+priors as inputs and demonstrate prior fusion, Jacobian-based
+measurement-consistency correction and forward residual evaluation.
