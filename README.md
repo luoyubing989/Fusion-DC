@@ -22,13 +22,20 @@ The Fusion-DC framework consists of three main components:
 
 | File or directory | Description |
 | --- | --- |
-| [`data/cylinder_replay/`](data/cylinder_replay/) | Representative cylindrical reconstruction cases |
-| [`data/fixed_placement/`](data/fixed_placement/) | Repeated voltage measurements under a fixed experimental configuration |
-| [`data/mesh_refinement/`](data/mesh_refinement/) | Reconstruction metrics at different forward mesh resolutions |
-| [`fusion_dc.py`](fusion_dc.py) | Fusion-DC reconstruction routines |
+| [`data/cylinder_correction/`](data/cylinder_correction/) | Relative correction magnitudes for cylindrical simulations |
+| [`data/cylinder_replay/`](data/cylinder_replay/) | Cylindrical reconstruction examples with precomputed priors |
+| [`data/fixed_placement/`](data/fixed_placement/) | Repeated voltage measurements under a fixed tank configuration |
+| [`data/maize_measured_voltage/`](data/maize_measured_voltage/) | Measured boundary voltages and differential voltage pairs for maize ears |
+| [`data/mesh_refinement/`](data/mesh_refinement/) | Reconstruction metrics at three forward mesh resolutions |
+| [`data/parameter_calibration/`](data/parameter_calibration/) | Parameter settings and digitised sensitivity curves |
+| [`data/simulation_table1/`](data/simulation_table1/) | Selected performance metrics for learning-based reconstruction networks |
+| [`data/simulation_table2/`](data/simulation_table2/) | Selected simulation metrics for reconstruction methods |
+| [`data/tank_target_acquisitions/`](data/tank_target_acquisitions/) | Experimental acquisitions for different target configurations |
+| [`data/tank_target_endpoints/`](data/tank_target_endpoints/) | Angular deviations, sector responses and equivalent diameters |
+| [`fusion_dc.py`](fusion_dc.py) | Prior fusion and measurement-consistency correction |
 | [`analysis.py`](analysis.py) | Numerical and statistical analysis functions |
-| [`Fusion_DC_examples.ipynb`](Fusion_DC_examples.ipynb) | Mesh refinement and experimental repeatability analysis |
-| [`Fusion_DC_reconstruction.ipynb`](Fusion_DC_reconstruction.ipynb) | Fusion-DC reconstruction examples |
+| [`Fusion_DC_examples.ipynb`](Fusion_DC_examples.ipynb) | Mesh refinement, repeatability and measured-voltage analysis |
+| [`Fusion_DC_reconstruction.ipynb`](Fusion_DC_reconstruction.ipynb) | Fusion-DC reconstruction and forward residual evaluation |
 
 ## Data Description
 
